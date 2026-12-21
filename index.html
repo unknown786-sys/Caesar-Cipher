@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caesar Cipher Encryption System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Caesar Cipher</h1>
+        <p>Information Security Encryption & Decryption System</p>
+
+        <label>Enter Your Message</label>
+        <textarea id="message" placeholder="Enter your message here..."></textarea>
+
+        <label>Enter Key (0-25)</label>
+        <input type="number" id="key" value="3" min="0" max="25">
+
+        <div class="buttons">
+            <button onclick="encrypt()">Encrypt</button>
+            <button onclick="decrypt()">Decrypt</button>
+            <button onclick="bruteForce()">Brute Force</button>
+            <button onclick="clearFields()">Clear</button>
+        </div>
+
+        <h3>Result</h3>
+        <textarea id="result" readonly placeholder="Your result will appear here..."></textarea>
+
+        <h3>Brute Force Results</h3>
+        <div id="bruteResults"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
